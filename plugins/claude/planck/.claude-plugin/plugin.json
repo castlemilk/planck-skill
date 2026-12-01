@@ -1,0 +1,9 @@
+{
+  "name": "planck",
+  "description": "Inspect Planck workspaces, start ventures and research projects, and record evidence through MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Planck"
+  },
+  "homepage": "https://gamma-systems-pty-ltd-planck.apps.deephost.benebsworth.com/install"
+}

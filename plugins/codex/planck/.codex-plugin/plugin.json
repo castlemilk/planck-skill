@@ -1,0 +1,23 @@
+{
+  "name": "planck",
+  "description": "Inspect Planck workspaces, start ventures and research projects, and record evidence through MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Planck"
+  },
+  "homepage": "https://gamma-systems-pty-ltd-planck.apps.deephost.benebsworth.com/install",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Planck",
+    "shortDescription": "Work with Planck ventures",
+    "longDescription": "Inspect Planck workspaces, start ventures and research projects, and record evidence through MCP.",
+    "developerName": "Planck",
+    "category": "Productivity",
+    "capabilities": [
+      "Venture onboarding",
+      "Research and evidence"
+    ],
+    "websiteURL": "https://gamma-systems-pty-ltd-planck.apps.deephost.benebsworth.com/install"
+  }
+}

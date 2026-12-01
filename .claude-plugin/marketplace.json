@@ -1,0 +1,17 @@
+{
+  "name": "planck-tools",
+  "owner": {
+    "name": "Planck"
+  },
+  "metadata": {
+    "description": "Inspect Planck workspaces, start ventures and research projects, and record evidence through MCP."
+  },
+  "plugins": [
+    {
+      "name": "planck",
+      "description": "Inspect Planck workspaces, start ventures and research projects, and record evidence through MCP.",
+      "source": "./plugins/claude/planck",
+      "category": "productivity"
+    }
+  ]
+}

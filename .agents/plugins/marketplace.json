@@ -1,0 +1,20 @@
+{
+  "name": "planck-tools",
+  "interface": {
+    "displayName": "Planck Tools"
+  },
+  "plugins": [
+    {
+      "name": "planck",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/planck"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "planck": {
+      "type": "http",
+      "url": "https://gamma-systems-pty-ltd-planck.apps.deephost.benebsworth.com/api/mcp"
+    }
+  }
+}
